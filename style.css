@@ -1,0 +1,376 @@
+/* Resetting default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Header styles */
+.top-first {
+    background-color: #007bff; 
+    padding: 20px; 
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 24px;
+    color: #fff;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.logo img {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%; 
+}
+
+.images img {
+    width: 80px;
+    height: 80px;
+    border-radius: 5px;
+}
+
+.top-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    font-size: 20px;
+    color: white;
+    cursor: pointer;
+}
+
+.top-list li {
+    margin-right: 20px; 
+    text-align: center;
+    transition: color 0.3s ease; 
+}
+
+.top-list li:hover {
+    color: #f8f9fa;
+}
+
+.top-list li a {
+    text-decoration: none;
+    color: #fff;
+    font-size: 20px;
+    font-weight: bold; 
+}
+
+/* Mobile View */
+@media (max-width: 768px) {
+    .top-first {
+        justify-content: center; /* Center items */
+        padding: 10px; /* Reduce padding */
+    }
+
+    .top-list {
+        flex-direction: column; /* Stack items vertically */
+        align-items: center; /* Center items horizontally */
+    }
+
+    .top-list li {
+        margin: 10px 0; /* Adjust spacing between menu items */
+    }
+
+    .btn {
+        width: 100%; /* Make button fill the width */
+        max-width: 200px; /* Limit button width */
+        padding: 10px 20px; /* Adjust padding */
+        font-size: 16px; /* Adjust font size */
+    }
+
+    .first {
+        padding: 20px; /* Add padding for better spacing */
+    }
+
+    .details h3 {
+        font-size: 24px; /* Adjust font size */
+        margin-bottom: 10px; /* Adjust margin */
+    }
+
+    .details h3 span {
+        font-size: 18px; /* Adjust font size */
+    }
+
+    .image img {
+        max-width: 100%; /* Make image responsive */
+        height: auto;
+        margin-top: 20px; /* Adjust margin */
+    }
+}
+
+
+/* Social media icons styles */
+.social-icons {
+    margin-top: 20px; 
+}
+
+.social-icons a {
+    margin-right: 10px; 
+    color: #007bff; 
+    font-size: 24px; 
+}
+
+.social-icons a:hover {
+    color: #0056b3; 
+}
+
+
+
+/* Homepage section styles */
+.first {
+    padding: 50px;
+    background-color: #f8f9fa;
+}
+
+.details {
+    text-align: center;
+}
+
+.details h3 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+.details h3 span {
+    color: #007bff; 
+}
+
+.image img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    border-radius: 5px;
+    margin-top: 20px;
+}
+
+.top-mid {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.btn {
+    background-color: #007bff; 
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease; 
+}
+
+.btn:hover {
+    background-color: #0056b3; 
+}
+
+
+/* General styles */
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+}
+
+/* Navigation */
+.top-first {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #333; 
+    padding: 10px 20px; 
+}
+
+.top-list {
+    list-style: none;
+}
+
+.top-list li {
+    display: inline-block;
+    margin-right: 20px;
+}
+
+.top-list li a {
+    text-decoration: none;
+    color: #fff;
+    font-weight: bold;
+}
+
+.top-list li a:hover {
+    text-decoration: underline;
+}
+
+.btn {
+    background-color: #007bff; 
+    color: #fff;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+/* Main content sections */
+.first {
+    padding: 50px; 
+}
+
+/* About section */
+.exp {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.exp h1 {
+    font-size: 36px;
+    color: #333;
+}
+
+.exp h4 {
+    font-size: 18px;
+    color: #666;
+}
+
+/* Skills section */
+.skills {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 20px;
+    text-align: center;
+    margin-bottom: 40px; 
+}
+
+.skills div {
+    padding: 20px;
+    background-color: #f4f4f4; 
+    border-radius: 5px;
+}
+
+.skills div i {
+    font-size: 80px;
+    margin-bottom: 10px;
+}
+
+/* Education section */
+.blogs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+    margin-bottom: 40px; 
+}
+
+.blogs .b1 {
+    flex: 1 1 300px;
+    max-width: 300px;
+}
+
+.blogs img {
+    width: 100%;
+    border-radius: 5px;
+}
+
+.blogs h6 {
+    font-size: 16px;
+    color: #333;
+    margin-top: 10px;
+}
+
+.blogs h6 span {
+    color: #666;
+}
+
+/* Contact section styles */
+.contact-container {
+    max-width: 600px; 
+    margin: 0 auto;
+    padding: 20px;
+    border: 2px solid #007bff; 
+    border-radius: 10px;
+    background-color: #f8f9fa; 
+}
+
+.form {
+    text-align: center;
+    margin-bottom: 20px; 
+}
+
+.input-box,
+.share {
+    width: 100%;
+    padding: 14px;
+    margin-bottom: 20px;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+    font-size: 16px;
+    transition: border-color 0.3s ease; 
+}
+
+.input-box:focus,
+.share:focus {
+    border-color: #007bff; 
+    outline: none;
+}
+
+.share {
+    height: 150px;
+}
+
+.btn {
+    background-color: #007bff; 
+    color: #fff;
+    border: none;
+    padding: 14px 24px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 18px;
+    transition: background-color 0.3s ease; 
+}
+
+.btn:hover {
+    background-color: #0056b3; 
+}
+
+/* Footer styles */
+.last {
+    background-color: #333; 
+    color: #fff; 
+    padding: 20px; 
+    text-align: center; 
+    border-radius: 10px; 
+    margin-top: 40px; 
+}
+
+.last p {
+    margin-bottom: 10px; 
+}
+
+.last i {
+    margin-right: 10px; 
+}
+
+.last small {
+    display: block; 
+    margin-top: 20px; 
+    font-size: 14px;
+}
+
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .input-box,
+    .share {
+        width: calc(100% - 28px); 
+    }
+
+    .btn {
+        width: 100%; 
+    }
+}
+
